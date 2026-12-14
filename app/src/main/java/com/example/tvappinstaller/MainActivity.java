@@ -1,5 +1,4 @@
 package com.example.tvappinstaller;
-// por aca estuvo cline
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.SharedPreferences;
